@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.14.0 on win32)" generated="2025-11-21T20:10:13.242660" rpa="false" schemaversion="5">
+<suite id="s1" name="Lapasrada automate" source="C:\Users\meekh\OneDrive\เอกสาร\Lapasrada_automate">
+<suite id="s1-s1" name="Test" source="C:\Users\meekh\OneDrive\เอกสาร\Lapasrada_automate\test.robot">
+<test id="s1-s1-t1" name="Login" line="10">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-11-21T20:10:13.843201" level="INFO">Opening browser 'chrome' to base url 'https://www.youtube.com/'.</msg>
+<arg>${url_youtube}</arg>
+<arg>${browser}</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-11-21T20:10:13.841881" elapsed="6.261188"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-11-21T20:10:20.103850" elapsed="0.123285"/>
+</kw>
+<status status="PASS" start="2025-11-21T20:10:13.832108" elapsed="6.396136"/>
+</test>
+<status status="PASS" start="2025-11-21T20:10:13.400075" elapsed="6.840243"/>
+</suite>
+<status status="PASS" start="2025-11-21T20:10:13.295220" elapsed="6.956112"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Lapasrada automate" id="s1" pass="1" fail="0" skip="0">Lapasrada automate</stat>
+<stat name="Test" id="s1-s1" pass="1" fail="0" skip="0">Lapasrada automate.Test</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
